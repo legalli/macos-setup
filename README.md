@@ -85,6 +85,11 @@ brew install --cask rectangle obsidian
 
 ``` script
 brew install docker kubernetes-cli helm minikube
+brew install --cask docker-desktop
+# start docker-desktop, configure max resources
+# calculate MINIKUBE_MEM = MIN(total memory * 0.6 * 0.8, docker memory)
+# output in MB, example for 36GB => 36864 * 0.6 * 0.8 = 17694
+minikube start --memory="${MINIKUBE_MEM}" --driver=docker --force
 ```
 
 
