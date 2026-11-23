@@ -15,7 +15,6 @@ brew install bat fzf tree jq bash`
 echo "/opt/homebrew/bin/bash" | sudo tee -a /etc/shells
 ```
 
-
 ## Configure terminal and command line
 
 - iTerm2 preferences -> Profiles -> Keys → + icon
@@ -71,15 +70,14 @@ source <(fzf --zsh)
 export PATH=/opt/homebrew/bin:$PATH
 ```
 
-
 # Utilities
 
 - Install [Bitwarden](https://bitwarden.com/)
 - Run
 ``` script
 brew install --cask rectangle obsidian
+brew install --cask alt-tab
 ```
-
 
 # Virtualization
 
@@ -92,7 +90,6 @@ brew install --cask docker-desktop
 minikube start --memory="${MINIKUBE_MEM}" --driver=docker --force
 ```
 
-
 # Confluent-specific CLI
 
 ``` script
@@ -101,7 +98,6 @@ brew tap common-fate/granted
 brew install granted
 ```
 [Getting started with granted](https://docs.commonfate.io/granted/getting-started)
-
 
 # Coding
 
@@ -125,13 +121,17 @@ brew install --cask jetbrains-toolbox
 curl -s "https://get.sdkman.io" | bash
 ```
 
+## NodeJS
+
+``` script
+brew install node
+```
 
 # Personal
 
 ``` script
 brew install --cask spotify whatsapp telegram
 ```
-
 
 # Configure behavior
 
@@ -145,5 +145,5 @@ brew install --cask spotify whatsapp telegram
 
 ``` script
 defaults write com.apple.dock persistent-apps -array-add '{"tile-type"="spacer-tile";}'; killall Dock
- defaults write com.apple.dock persistent-apps -array-add '{"tile-type"="small-spacer-tile";}'; killall Dock
+defaults write com.apple.dock persistent-apps -array-add '{"tile-type"="small-spacer-tile";}'; killall Dock
  ```
