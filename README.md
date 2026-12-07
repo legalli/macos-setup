@@ -11,17 +11,17 @@ Step-by-step guide to setup a new MacOS.
 - Run
 ```script
 brew install --cask iterm2
-brew install bat fzf tree jq bash`
+brew install bat fzf tree jq bash
 echo "/opt/homebrew/bin/bash" | sudo tee -a /etc/shells
 ```
 
 ## Configure terminal and command line
 
-- iTerm2 preferences -> Profiles -> Keys → + icon
-  - ⌘← : escape sequence OH
-  - ⌘→ : escape sequence OF
-  - ⌥← : escape sequence b
-  - ⌥→ : escape sequence f
+- iTerm2 → Settings → Profiles → Keys → Key Bindings → + icon
+  - ⌘← → send escape sequence → OH → Apply to current session
+  - ⌘→ → send escape sequence → OF → Apply to current session
+  - ⌥← → send escape sequence → b → Apply to current session
+  - ⌥→ → send escape sequence → f → Apply to current session
 
 ``` script
 cp apple-modified.zsh-theme ~/.oh-my-zsh/custom/themes/apple-modified.zsh-theme
