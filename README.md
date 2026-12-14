@@ -49,7 +49,7 @@ fi
 ##########################################
 ```
 
-### `.bashprofile`
+### `.bash_profile`
 
 ``` shell
 if [ -f ~/.bashrc ]; then
